@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Honeycrisp Apple",
+    "category": "Fruit",
+    "price": 1.49,
+    "description": "Crisp, sweet, and juicy apple variety perfect for snacking or salads.",
+    "image": "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce"
+  },
+  {
+    "id": 2,
+    "name": "Banana",
+    "category": "Fruit",
+    "price": 0.39,
+    "description": "Ripe yellow bananas rich in potassium and natural sweetness.",
+    "image": "https://images.pexels.com/photos/61127/pexels-photo-61127.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Broccoli",
+    "category": "Vegetable",
+    "price": 2.29,
+    "description": "Fresh green broccoli crowns high in fiber, vitamins, and antioxidants.",
+    "image": "https://images.unsplash.com/photo-1584270354949-1a1b91b0b6c5"
+  },
+  {
+    "id": 4,
+    "name": "Carrots",
+    "category": "Vegetable",
+    "price": 1.79,
+    "description": "Crunchy orange carrots ideal for snacks, soups, and salads.",
+    "image": "https://images.unsplash.com/photo-1582515073490-dc84d3ed6a33"
+  },
+  {
+    "id": 5,
+    "name": "Strawberries",
+    "category": "Fruit",
+    "price": 3.99,
+    "description": "Sweet, red strawberries bursting with flavor and vitamin C.",
+    "image": "https://images.unsplash.com/photo-1565958011705-44e211f4d2b4"
+  },
+  {
+    "id": 6,
+    "name": "Avocado",
+    "category": "Fruit",
+    "price": 1.99,
+    "description": "Creamy Hass avocados perfect for toast, guacamole, or salads.",
+    "image": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba"
+  },
+  {
+    "id": 7,
+    "name": "Spinach",
+    "category": "Leafy Green",
+    "price": 2.49,
+    "description": "Tender baby spinach leaves rich in iron and vitamins A and K.",
+    "image": "https://images.unsplash.com/photo-1611078489935-0cb964de46d2"
+  },
+  {
+    "id": 8,
+    "name": "Blueberries",
+    "category": "Fruit",
+    "price": 4.49,
+    "description": "Plump, antioxidant-rich blueberries great for smoothies and cereals.",
+    "image": "https://images.unsplash.com/photo-1502741338009-cac2772e18bc"
+  },
+  {
+    "id": 9,
+    "name": "Tomato",
+    "category": "Vegetable",
+    "price": 1.59,
+    "description": "Juicy red tomatoes ideal for salads, sandwiches, and sauces.",
+    "image": "https://images.unsplash.com/photo-1571689936040-72dca6e7f3a5"
+  },
+  {
+    "id": 10,
+    "name": "Red Bell Pepper",
+    "category": "Vegetable",
+    "price": 1.29,
+    "description": "Sweet and crisp red bell peppers packed with vitamin C and flavor.",
+    "image": "https://images.unsplash.com/photo-1604908176997-8b29f1c3b84b"
+  }
+]
